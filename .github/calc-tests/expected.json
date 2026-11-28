@@ -72,6 +72,98 @@
   "live": "polite"
  },
  {
+  "page": "kidem-tazminati-hesaplama",
+  "fields": {
+   "start": "2016-01-01",
+   "end": "2026-11-01",
+   "salary": "150000",
+   "cap": ""
+  },
+  "kind": "ok",
+  "text": "TAHMİNİ BRÜT KIDEM TAZMİNATI ₺799.312,59 ÇALIŞMA SÜRESİ 3957 gün TAVANA TABİ BRÜT ÜCRET ₺73.729,87 Tavan kutusu boş bırakıldığı için çıkış tarihindeki resmî tavan (₺73.729,87) esas alındı. Brüt tutardır; damga vergisi kesintisi ayrıca uygulanır.",
+  "live": "polite"
+ },
+ {
+  "page": "kidem-tazminati-hesaplama",
+  "fields": {
+   "start": "2016-01-01",
+   "end": "2026-11-01",
+   "salary": "50000",
+   "cap": ""
+  },
+  "kind": "ok",
+  "text": "TAHMİNİ BRÜT KIDEM TAZMİNATI ₺542.054,79 ÇALIŞMA SÜRESİ 3957 gün TAVANA TABİ BRÜT ÜCRET ₺50.000,00 Tavan kutusu boş bırakıldığı için çıkış tarihindeki resmî tavan (₺73.729,87) esas alındı. Brüt tutardır; damga vergisi kesintisi ayrıca uygulanır.",
+  "live": "polite"
+ },
+ {
+  "page": "kidem-tazminati-hesaplama",
+  "fields": {
+   "start": "2010-01-01",
+   "end": "2023-06-01",
+   "salary": "50000",
+   "cap": ""
+  },
+  "kind": "bad",
+  "text": "Araçta 1 Ocak 2024 – 31 Aralık 2026 dönemindeki resmî tavanlar yer alır. Bu çıkış tarihi için ilgili dönemin kıdem tazminatı tavanını kutuya yazın.",
+  "live": "polite"
+ },
+ {
+  "page": "kidem-tazminati-hesaplama",
+  "fields": {
+   "start": "1900-01-01",
+   "end": "2025-01-01",
+   "salary": "50000",
+   "cap": "53919"
+  },
+  "kind": "bad",
+  "text": "İşe giriş ve çıkış tarihleri 1950 ile 2027 yılları arasında olmalıdır.",
+  "live": "polite"
+ },
+ {
+  "page": "yasal-faiz-hesaplama",
+  "fields": {
+   "principal": "10000",
+   "rate": "500",
+   "start": "2025-01-01",
+   "end": "2026-01-01"
+  },
+  "kind": "bad",
+  "text": "Yıllık faiz oranı en fazla %200 olarak girilebilir.",
+  "live": "polite"
+ },
+ {
+  "page": "yasal-faiz-hesaplama",
+  "fields": {
+   "principal": "10000",
+   "rate": "24",
+   "start": "2025-01-01",
+   "end": "9999-12-31"
+  },
+  "kind": "bad",
+  "text": "Başlangıç ve bitiş tarihleri 1950 ile 2027 yılları arasında olmalıdır.",
+  "live": "polite"
+ },
+ {
+  "page": "fazla-mesai-hesaplama",
+  "fields": {
+   "salary": "30000",
+   "hours": "1e308"
+  },
+  "kind": "bad",
+  "text": "Geçerli ücret ve fazla çalışma süresi (0–20.000 saat) girin.",
+  "live": "polite"
+ },
+ {
+  "page": "yillik-izin-ucreti-hesaplama",
+  "fields": {
+   "salary": "30000",
+   "days": "99999"
+  },
+  "kind": "bad",
+  "text": "Geçerli ücret ve izin günü (0–2.000 gün) girin.",
+  "live": "polite"
+ },
+ {
   "page": "ihbar-tazminati-hesaplama",
   "fields": {
    "months": "24",
@@ -118,7 +210,7 @@
    "salary": "-50000"
   },
   "kind": "bad",
-  "text": "Geçerli çalışma süresi ve ücret girin.",
+  "text": "Geçerli çalışma süresi (0–600 ay) ve ücret girin.",
   "live": "polite"
  },
  {
@@ -128,7 +220,7 @@
    "salary": "50000"
   },
   "kind": "bad",
-  "text": "Geçerli çalışma süresi ve ücret girin.",
+  "text": "Geçerli çalışma süresi (0–600 ay) ve ücret girin.",
   "live": "polite"
  },
  {
@@ -158,7 +250,7 @@
    "hours": "10"
   },
   "kind": "bad",
-  "text": "Geçerli ücret ve fazla çalışma süresi girin.",
+  "text": "Geçerli ücret ve fazla çalışma süresi (0–20.000 saat) girin.",
   "live": "polite"
  },
  {
@@ -168,7 +260,7 @@
    "hours": "-10"
   },
   "kind": "bad",
-  "text": "Geçerli ücret ve fazla çalışma süresi girin.",
+  "text": "Geçerli ücret ve fazla çalışma süresi (0–20.000 saat) girin.",
   "live": "polite"
  },
  {
@@ -198,7 +290,7 @@
    "days": "10"
   },
   "kind": "bad",
-  "text": "Geçerli ücret ve izin günü girin.",
+  "text": "Geçerli ücret ve izin günü (0–2.000 gün) girin.",
   "live": "polite"
  },
  {
@@ -208,7 +300,7 @@
    "days": "-10"
   },
   "kind": "bad",
-  "text": "Geçerli ücret ve izin günü girin.",
+  "text": "Geçerli ücret ve izin günü (0–2.000 gün) girin.",
   "live": "polite"
  },
  {
@@ -432,7 +524,7 @@
    "tereke": "100000"
   },
   "kind": "bad",
-  "text": "Kişi sayıları 0 veya daha büyük tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.",
+  "text": "Kişi sayıları 0 ile 100 arasında tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.",
   "live": "polite"
  },
  {
@@ -443,7 +535,7 @@
    "tereke": "-100000"
   },
   "kind": "bad",
-  "text": "Kişi sayıları 0 veya daha büyük tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.",
+  "text": "Kişi sayıları 0 ile 100 arasında tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.",
   "live": "polite"
  },
  {
@@ -456,7 +548,7 @@
    "tamKardes": "-1"
   },
   "kind": "bad",
-  "text": "Kişi sayıları 0 veya daha büyük tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.",
+  "text": "Kişi sayıları 0 ile 100 arasında tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.",
   "live": "polite"
  },
  {
@@ -467,7 +559,7 @@
    "olenCocuk": "-2"
   },
   "kind": "bad",
-  "text": "Kişi sayıları 0 veya daha büyük tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.",
+  "text": "Kişi sayıları 0 ile 100 arasında tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.",
   "live": "polite"
  },
  {
@@ -477,7 +569,7 @@
    "cocuk": "1.5"
   },
   "kind": "bad",
-  "text": "Kişi sayıları 0 veya daha büyük tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.",
+  "text": "Kişi sayıları 0 ile 100 arasında tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.",
   "live": "polite"
  },
  {
@@ -522,7 +614,7 @@
    "neden": "evet"
   },
   "kind": "bad",
-  "text": "Son üç yılda en fazla 1.080 gün prim bildirilebilir (yılda 360 gün). Girdiğiniz 1100 gün bu sınırı aşıyor; SGK hizmet dökümünüzdeki son üç yıla ait gün sayısını kontrol edin.",
+  "text": "Son üç yılda en fazla 1.080 gün prim bildirilebilir (yılda 360 gün). Girdiğiniz gün sayısı bu sınırı aşıyor; SGK hizmet dökümünüzdeki son üç yıla ait gün sayısını kontrol edin.",
   "live": "polite"
  },
  {
@@ -751,7 +843,7 @@
    "neden": "evet"
   },
   "kind": "bad",
-  "text": "Son üç yılda en fazla 1.080 gün prim bildirilebilir (yılda 360 gün). Girdiğiniz 9999 gün bu sınırı aşıyor; SGK hizmet dökümünüzdeki son üç yıla ait gün sayısını kontrol edin.",
+  "text": "Son üç yılda en fazla 1.080 gün prim bildirilebilir (yılda 360 gün). Girdiğiniz gün sayısı bu sınırı aşıyor; SGK hizmet dökümünüzdeki son üç yıla ait gün sayısını kontrol edin.",
   "live": "polite"
  },
  {
@@ -863,7 +955,7 @@
    "kidemCap": ""
   },
   "kind": "ok",
-  "text": "Çalışma süresi: 1827 gün Tahmini brüt kıdem tazminatı: ₺250.273,97",
+  "text": "Çalışma süresi: 1827 gün Tahmini brüt kıdem tazminatı: ₺233.532,80 Esas alınan tavan: ₺46.655,43 (çıkış tarihindeki resmî tavan)",
   "live": "polite"
  },
  {
@@ -905,6 +997,42 @@
  {
   "page": "index",
   "fields": {
+   "kidemStart": "2016-01-01",
+   "kidemEnd": "2026-11-01",
+   "kidemSalary": "150000",
+   "kidemCap": ""
+  },
+  "kind": "ok",
+  "text": "Çalışma süresi: 3957 gün Tahmini brüt kıdem tazminatı: ₺799.312,59 Esas alınan tavan: ₺73.729,87 (çıkış tarihindeki resmî tavan)",
+  "live": "polite"
+ },
+ {
+  "page": "index",
+  "fields": {
+   "kidemStart": "2010-01-01",
+   "kidemEnd": "2023-06-01",
+   "kidemSalary": "50000",
+   "kidemCap": ""
+  },
+  "kind": "bad",
+  "text": "Araçta 1 Ocak 2024 – 31 Aralık 2026 dönemindeki resmî tavanlar yer alır. Bu çıkış tarihi için ilgili dönemin kıdem tazminatı tavanını kutuya yazın.",
+  "live": "polite"
+ },
+ {
+  "page": "index",
+  "fields": {
+   "faizPrincipal": "10000",
+   "faizRate": "1e308",
+   "faizStart": "2025-01-01",
+   "faizEnd": "2026-01-01"
+  },
+  "kind": "bad",
+  "text": "Yıllık faiz oranı en fazla %200 olarak girilebilir.",
+  "live": "polite"
+ },
+ {
+  "page": "index",
+  "fields": {
    "ihbarMonths": "24",
    "ihbarSalary": "50000"
   },
@@ -929,7 +1057,7 @@
    "ihbarSalary": "-50000"
   },
   "kind": "bad",
-  "text": "Geçerli çalışma süresi ve ücret girin.",
+  "text": "Geçerli çalışma süresi (0–600 ay) ve ücret girin.",
   "live": "polite"
  },
  {
@@ -949,7 +1077,7 @@
    "mesaiHours": "10"
   },
   "kind": "bad",
-  "text": "Geçerli ücret ve fazla çalışma süresi girin.",
+  "text": "Geçerli ücret ve fazla çalışma süresi (0–20.000 saat) girin.",
   "live": "polite"
  },
  {
@@ -969,7 +1097,7 @@
    "izinDays": "14"
   },
   "kind": "bad",
-  "text": "Geçerli ücret ve izin günü girin.",
+  "text": "Geçerli ücret ve izin günü (0–2.000 gün) girin.",
   "live": "polite"
  },
  {

@@ -12,15 +12,15 @@ function money(x){return new Intl.NumberFormat('tr-TR',{style:'currency',currenc
 function int(id){var v=parseInt(el(id).value,10);return isFinite(v)&&v>0?v:0}
 function tamSayiMi(s){return /^\d+$/.test(s)}
 function girdiGecerli(){
-  var sayilar=['cocuk','tamKardes','anaKardes','babaKardes'].every(function(id){var s=String(el(id).value).trim();return s===''||tamSayiMi(s)});
-  var olenler=String(el('olenCocuk').value||'').split(/[,;\s]+/).filter(Boolean).every(tamSayiMi);
+  var sayilar=['cocuk','tamKardes','anaKardes','babaKardes'].every(function(id){var s=String(el(id).value).trim();return s===''||(tamSayiMi(s)&&+s<=100)});
+  var olenler=String(el('olenCocuk').value||'').split(/[,;\s]+/).filter(Boolean).every(function(x){return tamSayiMi(x)&&+x<=100});
   var t=String(el('tereke').value).trim();
   return sayilar&&olenler&&(t===''||parseFloat(t)>=0);
 }
 function yes(id){return el(id).value==='evet'}
 function list(id){return (el(id).value||'').split(/[,;\s]+/).map(function(x){return parseInt(x,10)}).filter(function(x){return isFinite(x)&&x>=0})}
 function hesapla(){
-  if(!girdiGecerli()){el('mirasResult').innerHTML='Kişi sayıları 0 veya daha büyük tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.';return}
+  if(!girdiGecerli()){el('mirasResult').innerHTML='Kişi sayıları 0 ile 100 arasında tam sayı, terekenin değeri 0 veya daha büyük bir tutar olmalıdır.';return}
   var es=yes('es'),cocuk=int('cocuk'),olen=list('olenCocuk'),estate=parseFloat(el('tereke').value)||0;
   var heirs=[],note=[];
   var torunKollari=olen.filter(function(x){return x>0});

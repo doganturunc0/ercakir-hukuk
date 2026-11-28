@@ -13,12 +13,15 @@ const r2 = x => Math.round(x * 100) / 100;
 const money = t => [...t.matchAll(/(-?)₺([\d.]+,\d{2})/g)].map(m => (m[1] ? -1 : 1) * +m[2].replace(/\./g, '').replace(',', '.'));
 const near = (a, b) => Math.abs(a - b) <= 0.011;
 // İş Kanunu m.17: <6 ay 2 hf; 6 ay–1,5 yıl 4 hf; 1,5–3 yıl 6 hf; >3 yıl 8 hf (18. ay sınırı sitede 6 hafta kabul edilmiş)
+// Kıdem tavanı (Hazine ve Maliye Bakanlığı): boş bırakılırsa çıkış tarihindeki tavan uygulanır; tablo dışı tarihte uyarı verilir.
+const TAVAN = [['2024-01-01', 35058.58], ['2024-07-01', 41828.42], ['2025-01-01', 46655.43], ['2025-07-01', 53919.68], ['2026-01-01', 64948.77], ['2026-07-01', 73729.87]];
+const tavanBul = iso => { if (iso < TAVAN[0][0] || iso > '2026-12-31') return 0; let t = 0; for (const [d, v] of TAVAN) if (iso >= d) t = v; return t };
 const ihbarHafta = m => m < 6 ? 2 : m < 18 ? 4 : m <= 36 ? 6 : 8;
 
 const T = [
  { name: 'Kıdem (sayfa)', page: 'kidem-tazminati-hesaplama', btn: 'main button[data-tool]', out: 'result',
-   gen: () => { const s = rdate(2000, 2025); let e = rdate(2001, 2026); if (e <= s) e = rdate(2026, 2026); return { start: s, end: e, salary: String(ri(17000, 250000)), cap: String(rf(30000, 80000)) } },
-   ref: v => { const d = days(v.start, v.end); if (d <= 0) return 'err'; if (d < 365) return 'yil'; return [r2(Math.min(+v.salary, +v.cap) * d / 365)] } },
+   gen: () => { const s = rdate(2000, 2025); let e = rdate(2001, 2026); if (e <= s) e = rdate(2026, 2026); return { start: s, end: e, salary: String(ri(17000, 250000)), cap: rnd() < .3 ? '' : String(rf(30000, 80000)) } },
+   ref: v => { const d = days(v.start, v.end); if (d <= 0) return 'err'; if (d < 365) return 'yil'; const cap = v.cap === '' ? tavanBul(v.end) : +v.cap; if (!cap) return 'err'; return [r2(Math.min(+v.salary, cap) * d / 365)] } },
  { name: 'İhbar (sayfa)', page: 'ihbar-tazminati-hesaplama', btn: 'main button[data-tool]', out: 'result',
    gen: () => ({ months: String(rnd() < .3 ? ri(0, 60) : rf(0, 400, 1)), salary: String(ri(17000, 250000)) }),
    ref: v => [r2(+v.salary / 30 * 7 * ihbarHafta(+v.months))] },
@@ -48,7 +51,7 @@ const T = [
  // Ana sayfa (script.js)
  { name: 'Kıdem (ana sayfa)', page: 'index', pre: '.calc-tabs button[data-tab="kidem"]', btn: '#kidem .calc-btn', out: 'kidemResult',
    gen: () => { const s = rdate(2000, 2025); let e = rdate(2001, 2026); if (e <= s) e = rdate(2026, 2026); return { kidemStart: s, kidemEnd: e, kidemSalary: String(ri(17000, 250000)), kidemCap: rnd() < .3 ? '' : String(rf(30000, 80000)) } },
-   ref: v => { const d = days(v.kidemStart, v.kidemEnd); if (d <= 0) return 'err'; if (d < 365) return 'yil'; const cap = v.kidemCap === '' ? Infinity : +v.kidemCap; return [r2(Math.min(+v.kidemSalary, cap) * d / 365)] } },
+   ref: v => { const d = days(v.kidemStart, v.kidemEnd); if (d <= 0) return 'err'; if (d < 365) return 'yil'; const cap = v.kidemCap === '' ? tavanBul(v.kidemEnd) : +v.kidemCap; if (!cap) return 'err'; return [r2(Math.min(+v.kidemSalary, cap) * d / 365)] } },
  { name: 'İhbar (ana sayfa)', page: 'index', pre: '.calc-tabs button[data-tab="ihbar"]', btn: '#ihbar .calc-btn', out: 'ihbarResult',
    gen: () => ({ ihbarMonths: String(rnd() < .3 ? ri(0, 60) : rf(0, 400, 1)), ihbarSalary: String(ri(17000, 250000)) }),
    ref: v => [r2(+v.ihbarSalary / 30 * 7 * ihbarHafta(+v.ihbarMonths))] },
