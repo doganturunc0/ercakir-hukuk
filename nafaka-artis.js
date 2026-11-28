@@ -14,7 +14,9 @@ el('nafakaBtn').addEventListener('click',function(e){
   var n=num('nafaka'),o=num('oran'),aySrc=String(el('ay').value).trim(),ay=aySrc===''?0:num('ay');
   if(!(n>0)){out.innerHTML='Mevcut aylık nafaka tutarını 0\'dan büyük bir sayı olarak girin.';return}
   if(!(o>=0)){out.innerHTML='Artış oranını 0 veya daha büyük bir sayı olarak girin (örneğin karardaki endeksin yıllık değişim oranı).';return}
+  if(!(o<=200)){out.innerHTML='Artış oranı en fazla %200 olarak girilebilir.';return}
   if(!(ay>=0)||Math.floor(ay)!==ay){out.innerHTML='Fark hesaplanacak ay sayısını 0 veya daha büyük bir tam sayı olarak girin; gerekmiyorsa boş bırakın.';return}
+  if(ay>600){out.innerHTML='Fark hesaplanacak ay sayısı en fazla 600 olabilir.';return}
   var yeni=r2(n*(1+o/100)),fark=r2(yeni-n);
   var items=[['Yeni aylık nafaka',money(yeni),1],['Aylık artış',money(fark)],['Uygulanan oran',pct(o)],['Yıllık toplam fark',money(r2(fark*12))]];
   if(ay>0)items.push(['Ödenmeyen artış farkı ('+ay+' ay)',money(r2(fark*ay))]);
