@@ -3,6 +3,32 @@
 (function () {
   'use strict';
   var LIMIT = 6;
+
+  // Başlık "Konu: ayrıntı" veya "Soru? ayrıntı" biçimindeyse ana başlık kalın, ayrıntı alt satırda gri gösterilir.
+  function split(card) {
+    var h = card.querySelector('h3');
+    if (!h || h.querySelector('.t-main')) return;
+    var t = h.textContent, m = t.match(/^(.+?)(:|\?)\s+(.+)$/);
+    if (!m) return;
+    h.textContent = '';
+    var main = document.createElement('span');
+    main.className = 't-main';
+    main.textContent = m[1] + (m[2] === '?' ? '?' : '');
+    if (m[2] === ':') { var v = document.createElement('span'); v.className = 'vh'; v.textContent = ':'; main.appendChild(v); }
+    var sub = document.createElement('span');
+    sub.className = 't-sub';
+    sub.textContent = ' ' + m[3];
+    h.appendChild(main);
+    h.appendChild(sub);
+    card.classList.add('has-sub');
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.topic-section .content-card'), split);
+  var results = document.getElementById('contentSearchResults');
+  if (results && 'MutationObserver' in window) {
+    new MutationObserver(function () {
+      Array.prototype.forEach.call(results.querySelectorAll('.content-card'), split);
+    }).observe(results, { childList: true });
+  }
   var sections = document.querySelectorAll('.topic-section');
   if (!sections.length) return;
 
