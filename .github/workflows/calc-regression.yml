@@ -9,6 +9,8 @@ on:
       - 'issizlik-maasi.js'
       - 'maas-haczi.js'
       - 'nafaka-artis.js'
+      - 'infaz-hesaplama.runtime-1.js'
+      - 'infaz-hesaplama-events.js'
       - 'tutar-bicim.js'
       - 'script.js'
       - 'index.html'
@@ -25,6 +27,8 @@ on:
       - 'issizlik-maasi.js'
       - 'maas-haczi.js'
       - 'nafaka-artis.js'
+      - 'infaz-hesaplama.runtime-1.js'
+      - 'infaz-hesaplama-events.js'
       - 'tutar-bicim.js'
       - 'script.js'
       - 'index.html'
@@ -57,3 +61,5 @@ jobs:
         run: BASE=http://127.0.0.1:8000/ node .github/calc-tests/sure.js
       - name: Amount fields thousands separator (typing, paste, delete)
         run: BASE=http://127.0.0.1:8000/ node .github/calc-tests/bicim.js
+      - name: Execution scenarios (5275 m.105/A, 107, 108, Geçici 6, 10, 11)
+        run: BASE=http://127.0.0.1:8000/ node .github/calc-tests/infaz.js
