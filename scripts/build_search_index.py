@@ -12,6 +12,21 @@ NOT_HEAD = {'İlgili içerikler', 'Başlıca kaynaklar', 'Sık sorulan sorular',
 def clean(s):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
 
+def tr_upper(s):
+    return s.replace('i', 'İ').replace('ı', 'I').upper()
+
+# Arama sonuçlarında gösterilen kategori, Hukuki İçerikler sayfasındaki konu bölümünden alınır;
+# böylece aynı alandaki yazılar tek bir kategori adıyla görünür.
+SECTION = {}
+hub = (root / 'hukuki-icerikler.html').read_text(encoding='utf-8')
+for sec in re.findall(r'<section class="topic-section".*?</section>', hub, re.S):
+    h2 = re.search(r'<h2[^>]*>(.*?)</h2>', sec, re.S)
+    for href in re.findall(r'<a class="content-card" href="([^"]+)"', sec):
+        SECTION[href] = tr_upper(clean(h2.group(1)))
+EXTRA = {'hakkimizda.html': 'BÜRO', 'iletisim.html': 'BÜRO', 'infaz-hesaplama.html': 'HESAPLAMA ARACI'}
+AREAS = {'aile-bosanma-hukuku.html', 'ceza-hukuku.html', 'gayrimenkul-hukuku.html', 'icra-iflas-hukuku.html', 'idare-hukuku.html',
+         'is-hukuku.html', 'kira-hukuku.html', 'miras-hukuku.html', 'sigorta-hukuku.html', 'ticaret-hukuku.html'}
+
 sitemap = (root / 'sitemap.xml').read_text(encoding='utf-8')
 pages = [u.split('/')[-1] for u in re.findall(r'<loc>https://avbusraturunc\.com/([^<]*)</loc>', sitemap)]
 items = []
@@ -33,7 +48,7 @@ for name in pages:
     items.append({
         'u': name,
         't': title,
-        'c': clean(eyebrow.group(1)).split('·')[0].strip() if eyebrow else '',
+        'c': SECTION.get(name) or EXTRA.get(name) or ('ÇALIŞMA ALANI' if name in AREAS else (clean(eyebrow.group(1)).split('·')[0].strip() if eyebrow else '')),
         'd': html.unescape(desc.group(1)) if desc else '',
         'h': ' | '.join(heads),
     })
