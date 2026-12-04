@@ -44,6 +44,10 @@ const T = [
    gen: () => ({ tur: 'calisan', maas: String(ri(10000, 300000)), oran: String(rnd() < .5 ? 25 : rf(25, 100)), borc: String(ri(1000, 3000000)), onceki: rnd() < .5 ? '' : String(ri(0, 1000000)) }),
    ref: v => { const k = r2(+v.maas * +v.oran / 100), s = Math.ceil(+v.borc / k); return [k, r2(+v.maas - k), r2(+v.borc - k * (s - 1))] },
    extra: (v, t) => { const k = r2(+v.maas * +v.oran / 100), s = Math.ceil(+v.borc / k), b = +v.onceki > 0 ? Math.ceil(+v.onceki / k) : 0; return t.includes(s + ' ay') && t.includes((b + s) + ' ay') } },
+ { name: 'İcra vekâlet ücreti', page: 'icra-vekalet-ucreti-hesaplama', btn: '#vekaletBtn', out: 'vekaletResult',
+   // 2026-2027 AAÜT m.11/1, 11/4 ve üçüncü kısım: 78.125 TL'ye kadar maktu 12.500 TL (takip miktarını geçemez), üstünde dilimli nispi ücret
+   gen: () => ({ tur: 'para', miktar: String(rnd() < .3 ? rf(1, 78125) : rnd() < .7 ? ri(78126, 3000000) : ri(3000000, 40000000)) }),
+   ref: v => { const x = +v.miktar; let u; if (x <= 78125) u = Math.min(12500, r2(x)); else { const D = [[8e5, 16], [8e5, 15], [16e5, 14], [16e5, 13], [24e5, 11], [32e5, 8], [4e6, 5], [48e5, 3], [56e5, 2], [Infinity, 1]]; let k = x; u = 0; for (const [w, o] of D) { if (k <= 0) break; const p = Math.min(k, w); u += r2(p * o / 100); k -= p } u = r2(u) } return [u, r2(u * .75)] } },
  { name: 'İşsizlik maaşı', page: 'issizlik-maasi-hesaplama', btn: '#issizBtn', out: 'issizResult',
    gen: () => { const a = ri(20000, 150000); const f = () => String(rnd() < .5 ? a : ri(20000, 150000)); return { ay1: f(), ay2: f(), ay3: f(), ay4: f(), primGun: String(ri(500, 1095)), son120: 'evet', neden: 'evet' } },
    ref: v => { const g = +v.primGun; if (g > 1080) return 'err'; const sure = g >= 1080 ? 300 : g >= 900 ? 240 : g >= 600 ? 180 : 0; if (!sure) return 'prim'; const o = (+v.ay1 + +v.ay2 + +v.ay3 + +v.ay4) / 4; const b = Math.min(r2(o * .4), r2(33030 * .8)); const d = r2(b * .00759), n = r2(b - d); return [n, b, d, r2(n * sure / 30), r2(o)] },

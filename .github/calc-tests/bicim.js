@@ -57,6 +57,7 @@ const E2E = [
   ['kira-artis-hesaplama', null, '#kiraBtn', 'kiraResult', { tufe: '33.4', sozlesme: '' }, { kira: ['18750', '18750'] }],
   ['nafaka-artis-hesaplama', null, '#nafakaBtn', 'nafakaResult', { oran: '31.07', ay: '5' }, { nafaka: ['7500', '7.500'] }],
   ['maas-haczi-hesaplama', null, '#hacizBtn', 'hacizResult', { tur: 'calisan', oran: '25' }, { maas: ['42000', '42000'], borc: ['250000', '250.000'], onceki: ['80000.5', '80000,50'] }],
+  ['icra-vekalet-ucreti-hesaplama', null, '#vekaletBtn', 'vekaletResult', { tur: 'para' }, { miktar: ['2000000', '2.000.000'] }],
   ['issizlik-maasi-hesaplama', null, '#issizBtn', 'issizResult', { primGun: '1000', son120: 'evet', neden: 'evet' }, { ay1: ['52000', '52000'], ay2: ['52000', '52.000'], ay3: ['54500.4', '54500,4'], ay4: ['54500.4', '54500,40'] }],
   ['miras-payi-hesaplama', null, '#mirasBtn', 'mirasResult', { es: 'evet', cocuk: '2' }, { tereke: ['1200000', '1200000'] }],
   ['index', '.calc-tabs button[data-tab="kidem"]', '#kidem .calc-btn', 'kidemResult', { kidemStart: '2015-03-01', kidemEnd: '2026-10-15' }, { kidemSalary: ['45000.5', '45000,5'], kidemCap: ['64948.77', '64948,77'] }],
@@ -72,7 +73,7 @@ const E2E = [
   const b = await chromium.launch(); const ctx = await b.newContext({ permissions: ['clipboard-read', 'clipboard-write'] }); const p = await ctx.newPage();
   const errs = []; p.on('pageerror', e => errs.push(e.message));
   // 1) Görünüm: her tutar kutusunda tüm senaryolar
-  const PAGES = ['kidem-tazminati-hesaplama', 'ihbar-tazminati-hesaplama', 'fazla-mesai-hesaplama', 'yillik-izin-ucreti-hesaplama', 'yasal-faiz-hesaplama', 'kira-artis-hesaplama', 'nafaka-artis-hesaplama', 'maas-haczi-hesaplama', 'issizlik-maasi-hesaplama', 'miras-payi-hesaplama', 'index'];
+  const PAGES = ['kidem-tazminati-hesaplama', 'ihbar-tazminati-hesaplama', 'fazla-mesai-hesaplama', 'yillik-izin-ucreti-hesaplama', 'yasal-faiz-hesaplama', 'kira-artis-hesaplama', 'nafaka-artis-hesaplama', 'maas-haczi-hesaplama', 'icra-vekalet-ucreti-hesaplama', 'issizlik-maasi-hesaplama', 'miras-payi-hesaplama', 'index'];
   let kutu = 0;
   for (const pg of PAGES) {
     await p.goto(BASE + pg + '.html');
@@ -86,7 +87,7 @@ const E2E = [
       }
     }
   }
-  check('tutar kutusu sayısı 24', kutu === 24, 'bulunan ' + kutu);
+  check('tutar kutusu sayısı 25', kutu === 25, 'bulunan ' + kutu);
   // 2) Uçtan uca: atanan değer ile klavyeyle biçimli yazılan değer aynı sonucu vermeli
   for (const [pg, tab, btn, out, fixed, money] of E2E) {
     const res = [];

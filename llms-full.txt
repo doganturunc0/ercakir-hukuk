@@ -282,6 +282,7 @@ Entity relationship: Avukat Büşra Turunç is the lawyer associated with Erçak
 - Kira artış hesaplama: https://avbusraturunc.com/kira-artis-hesaplama.html
 - İşsizlik maaşı hesaplama 2026: https://avbusraturunc.com/issizlik-maasi-hesaplama.html
 - Maaş haczi hesaplama: https://avbusraturunc.com/maas-haczi-hesaplama.html
+- İcra vekâlet ücreti hesaplama: https://avbusraturunc.com/icra-vekalet-ucreti-hesaplama.html
 - Nafaka artış hesaplama: https://avbusraturunc.com/nafaka-artis-hesaplama.html
 - Davam hangi mahkemede? Manisa ve 17 ilçesi için görevli mahkeme ve adliye rehberi: https://avbusraturunc.com/hangi-mahkeme.html
 - Hukuki süre hesaplama: https://avbusraturunc.com/sure-hesaplama.html
