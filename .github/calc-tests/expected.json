@@ -832,6 +832,125 @@
   "live": "polite"
  },
  {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": "10000"
+  },
+  "kind": "ok",
+  "text": "İCRA VEKÂLET ÜCRETİ ₺10.000,00 ÖDEME SÜRESİNDE ÖDENİRSE (DÖRTTE ÜÇ) ₺7.500,00 HESAP YÖNTEMİ Maktu ücret, takip miktarıyla sınırlı Hesap, 3 Kasım 2026'da yürürlüğe giren 2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göredir. Takipte kesinleşen miktar takip miktarından azsa maktu ücret o miktarı geçemez.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": "50000"
+  },
+  "kind": "ok",
+  "text": "İCRA VEKÂLET ÜCRETİ ₺12.500,00 ÖDEME SÜRESİNDE ÖDENİRSE (DÖRTTE ÜÇ) ₺9.375,00 HESAP YÖNTEMİ Maktu ücret Hesap, 3 Kasım 2026'da yürürlüğe giren 2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göredir. Takipte kesinleşen miktar takip miktarından azsa maktu ücret o miktarı geçemez.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": "78125"
+  },
+  "kind": "ok",
+  "text": "İCRA VEKÂLET ÜCRETİ ₺12.500,00 ÖDEME SÜRESİNDE ÖDENİRSE (DÖRTTE ÜÇ) ₺9.375,00 HESAP YÖNTEMİ Maktu ücret Hesap, 3 Kasım 2026'da yürürlüğe giren 2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göredir. Takipte kesinleşen miktar takip miktarından azsa maktu ücret o miktarı geçemez.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": "78125.01"
+  },
+  "kind": "ok",
+  "text": "İCRA VEKÂLET ÜCRETİ ₺12.500,00 ÖDEME SÜRESİNDE ÖDENİRSE (DÖRTTE ÜÇ) ₺9.375,00 HESAP YÖNTEMİ Nispi ücret (üçüncü kısım) Dilim dilim hesap Dilim Oran Ücret ₺0,00 – ₺78.125,01 %16 ₺12.500,00 Hesap, 3 Kasım 2026'da yürürlüğe giren 2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göredir. Takipte kesinleşen miktar takip miktarından azsa maktu ücret o miktarı geçemez.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": "500000"
+  },
+  "kind": "ok",
+  "text": "İCRA VEKÂLET ÜCRETİ ₺80.000,00 ÖDEME SÜRESİNDE ÖDENİRSE (DÖRTTE ÜÇ) ₺60.000,00 HESAP YÖNTEMİ Nispi ücret (üçüncü kısım) Dilim dilim hesap Dilim Oran Ücret ₺0,00 – ₺500.000,00 %16 ₺80.000,00 Hesap, 3 Kasım 2026'da yürürlüğe giren 2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göredir. Takipte kesinleşen miktar takip miktarından azsa maktu ücret o miktarı geçemez.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": "2000000"
+  },
+  "kind": "ok",
+  "text": "İCRA VEKÂLET ÜCRETİ ₺304.000,00 ÖDEME SÜRESİNDE ÖDENİRSE (DÖRTTE ÜÇ) ₺228.000,00 HESAP YÖNTEMİ Nispi ücret (üçüncü kısım) Dilim dilim hesap Dilim Oran Ücret ₺0,00 – ₺800.000,00 %16 ₺128.000,00 ₺800.000,00 – ₺1.600.000,00 %15 ₺120.000,00 ₺1.600.000,00 – ₺2.000.000,00 %14 ₺56.000,00 Hesap, 3 Kasım 2026'da yürürlüğe giren 2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göredir. Takipte kesinleşen miktar takip miktarından azsa maktu ücret o miktarı geçemez.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": "24800000"
+  },
+  "kind": "ok",
+  "text": "İCRA VEKÂLET ÜCRETİ ₺1.656.000,00 ÖDEME SÜRESİNDE ÖDENİRSE (DÖRTTE ÜÇ) ₺1.242.000,00 HESAP YÖNTEMİ Nispi ücret (üçüncü kısım) Dilim dilim hesap Dilim Oran Ücret ₺0,00 – ₺800.000,00 %16 ₺128.000,00 ₺800.000,00 – ₺1.600.000,00 %15 ₺120.000,00 ₺1.600.000,00 – ₺3.200.000,00 %14 ₺224.000,00 ₺3.200.000,00 – ₺4.800.000,00 %13 ₺208.000,00 ₺4.800.000,00 – ₺7.200.000,00 %11 ₺264.000,00 ₺7.200.000,00 – ₺10.400.000,00 %8 ₺256.000,00 ₺10.400.000,00 – ₺14.400.000,00 %5 ₺200.000,00 ₺14.400.000,00 – ₺19.200.000,00 %3 ₺144.000,00 ₺19.200.000,00 – ₺24.800.000,00 %2 ₺112.000,00 Hesap, 3 Kasım 2026'da yürürlüğe giren 2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göredir. Takipte kesinleşen miktar takip miktarından azsa maktu ücret o miktarı geçemez.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": "30000000"
+  },
+  "kind": "ok",
+  "text": "İCRA VEKÂLET ÜCRETİ ₺1.708.000,00 ÖDEME SÜRESİNDE ÖDENİRSE (DÖRTTE ÜÇ) ₺1.281.000,00 HESAP YÖNTEMİ Nispi ücret (üçüncü kısım) Dilim dilim hesap Dilim Oran Ücret ₺0,00 – ₺800.000,00 %16 ₺128.000,00 ₺800.000,00 – ₺1.600.000,00 %15 ₺120.000,00 ₺1.600.000,00 – ₺3.200.000,00 %14 ₺224.000,00 ₺3.200.000,00 – ₺4.800.000,00 %13 ₺208.000,00 ₺4.800.000,00 – ₺7.200.000,00 %11 ₺264.000,00 ₺7.200.000,00 – ₺10.400.000,00 %8 ₺256.000,00 ₺10.400.000,00 – ₺14.400.000,00 %5 ₺200.000,00 ₺14.400.000,00 – ₺19.200.000,00 %3 ₺144.000,00 ₺19.200.000,00 – ₺24.800.000,00 %2 ₺112.000,00 ₺24.800.000,00 – ₺30.000.000,00 %1 ₺52.000,00 Hesap, 3 Kasım 2026'da yürürlüğe giren 2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göredir. Takipte kesinleşen miktar takip miktarından azsa maktu ücret o miktarı geçemez.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "tahliye"
+  },
+  "kind": "ok",
+  "text": "İCRA VEKÂLET ÜCRETİ ₺26.000,00 ÖDEME SÜRESİNDE ÖDENİRSE (DÖRTTE ÜÇ) ₺19.500,00 HESAP YÖNTEMİ Maktu ücret (tahliye takibi) Hesap, 3 Kasım 2026'da yürürlüğe giren 2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göredir. Takipte kesinleşen miktar takip miktarından azsa maktu ücret o miktarı geçemez.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": "0"
+  },
+  "kind": "bad",
+  "text": "Takip miktarını 0'dan büyük bir tutar olarak girin.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": "-5000"
+  },
+  "kind": "bad",
+  "text": "Takip miktarını 0'dan büyük bir tutar olarak girin.",
+  "live": "polite"
+ },
+ {
+  "page": "icra-vekalet-ucreti-hesaplama",
+  "fields": {
+   "tur": "para",
+   "miktar": ""
+  },
+  "kind": "bad",
+  "text": "Takip miktarını 0'dan büyük bir tutar olarak girin.",
+  "live": "polite"
+ },
+ {
   "page": "issizlik-maasi-hesaplama",
   "fields": {
    "ay1": "40000",
