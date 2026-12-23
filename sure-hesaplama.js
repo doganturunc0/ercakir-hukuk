@@ -81,17 +81,19 @@
     var half = holiday(end);
     var warn = [];
     if (half && !half.full) warn.push('Son gün ' + half.name + '. Bu gün saat 13.00\'ten itibaren tatil olduğundan araç süreyi uzatmadı; başvurunuzu öğleden önce yapmanız güvenli olur.');
-    if (iso(end) > COVERED_UNTIL) warn.push('Son gün 2028 yılına denk geliyor. Araçta 2028 dini bayram tarihleri henüz yer almadığından sonucu resmî tatil takvimiyle ayrıca kontrol edin.');
+    var pre = iso(end) > COVERED_UNTIL, yil = end.getUTCFullYear();
+    if (pre) steps[0] = steps[0].replace(' günü dolar.', ' günü dolar (ön hesap).');
     if (inp.value < '2026-01-01') warn.push('Başlangıç tarihi 2025 yılında; 2025 tatillerinin süreye etkisi ayrıca kontrol edilmelidir.');
 
     var h3 = document.createElement('p');
     h3.className = 'sure-son';
-    h3.textContent = (iso(end) > COVERED_UNTIL ? 'Son gün (ön hesap): ' : 'Son gün: ') + fmt(end);
+    h3.textContent = (pre ? 'Son gün (ön hesap): ' : 'Son gün: ') + fmt(end);
     out.appendChild(h3);
+    if (pre) { var pw = document.createElement('p'); pw.className = 'sure-warn'; pw.textContent = 'Son gün ' + yil + ' yılına denk geliyor. Araçta ' + yil + ' yılının dini bayram tarihleri yer almadığından bu sonuç bir ön hesaptır; son günü resmî tatil takvimiyle ayrıca kontrol edin.'; out.appendChild(pw); }
     var ul = document.createElement('ul');
     ul.className = 'sure-steps';
     steps.forEach(function (s) { ul.appendChild(li(s)); });
-    if (!moved && steps.length === 1) ul.appendChild(li('Son gün iş gününe denk geldiği için ayrıca uzama olmadı.'));
+    if (!moved && steps.length === 1) ul.appendChild(li(pre ? 'Bu tarih hafta sonuna ve sabit tarihli resmî tatillere denk gelmiyor; ' + yil + ' dini bayramları araçta bulunmadığından iş günü olup olmadığı kesinleşmiş değildir.' : 'Son gün iş gününe denk geldiği için ayrıca uzama olmadı.'));
     out.appendChild(ul);
     warn.forEach(function (w) { var p = document.createElement('p'); p.className = 'sure-warn'; p.textContent = w; out.appendChild(p); });
   }
