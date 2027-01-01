@@ -164,19 +164,19 @@ Entity relationship: Avukat Büşra Turunç is the lawyer associated with Erçak
 119. Dolandırıcılık Suçu: Cezası, Nitelikli Hâller ve Mağdurun Yapabilecekleri: https://avbusraturunc.com/dolandiricilik-sucu.html
 120. Tehdit Suçu (TCK 106): Cezası, Şikâyet ve Uzlaştırma: https://avbusraturunc.com/tehdit-sucu.html
 121. Kasten Yaralama Suçu (TCK 86–87): Cezası, Şikâyet ve Uzlaştırma: https://avbusraturunc.com/kasten-yaralama-sucu.html
-122. Alkollü Araç Kullanma Cezası (2026): Promil Sınırı, Ehliyet ve Hapis: https://avbusraturunc.com/alkollu-arac-kullanma-cezasi.html
+122. Alkollü Araç Kullanma Cezası (2027): Promil Sınırı, Ehliyet ve Hapis: https://avbusraturunc.com/alkollu-arac-kullanma-cezasi.html
 123. Kira Ödenmezse İcra Yoluyla Tahliye: Süreler ve Adımlar: https://avbusraturunc.com/kira-odenmezse-icra-yoluyla-tahliye.html
 124. Kiracı Sözleşme Bitmeden Çıkarsa Ne Olur? Kira Borcu ve Depozito: https://avbusraturunc.com/kiracinin-sozlesme-bitmeden-cikmasi.html
 125. Kıdem Tazminatı Tavanı 2026: Ocak ve Temmuz Tutarları ve Hesaplama: https://avbusraturunc.com/kidem-tazminati-tavani-2026.html
-126. İşsizlik Maaşı 2026: Kimler Alabilir, Ne Kadar ve Kaç Ay?: https://avbusraturunc.com/issizlik-maasi-2026.html
+126. İşsizlik Maaşı 2027: Kimler Alabilir, Ne Kadar ve Kaç Ay?: https://avbusraturunc.com/issizlik-maasi-2026.html
 127. Aidat Borcu Ödenmezse Ne Olur? Gecikme Tazminatı, İcra ve Kiracının Sorumluluğu: https://avbusraturunc.com/aidat-borcu-odenmezse.html
 128. Destekten Yoksun Kalma Tazminatı: Kimler İsteyebilir, Nasıl Hesaplanır?: https://avbusraturunc.com/destekten-yoksun-kalma-tazminati.html
 129. e-Tebligat Nedir? Kimler Zorunlu, Tebliğ Ne Zaman Yapılmış Sayılır?: https://avbusraturunc.com/e-tebligat-nedir.html
 130. Soybağının Reddi Davası: Kimler Açabilir, Süre ve DNA Testi: https://avbusraturunc.com/soybaginin-reddi-davasi.html
 131. UYAP'tan Dava Dosyası Sorgulama: e-Devlet Şifresiyle Neler Görülür, Neler Görülmez?: https://avbusraturunc.com/uyap-dava-dosyasi-sorgulama.html
 132. e-Devlet'ten İcra Dosyası Sorgulama: Hakkınızda Takip Var mı, Ne Yapmalısınız?: https://avbusraturunc.com/e-devlet-icra-dosyasi-sorgulama.html
-133. Dava Harçları 2026: Başvurma, Karar ve İlam, İstinaf Harcı Ne Kadar?: https://avbusraturunc.com/dava-harclari-2026.html
-134. Arabuluculuk Ücreti 2026: Kim Öder, Anlaşma Olursa ve Olmazsa Ne Kadar?: https://avbusraturunc.com/arabuluculuk-ucreti-2026.html
+133. Dava Harçları 2027: Başvurma, Karar ve İlam, İstinaf Harcı Ne Kadar?: https://avbusraturunc.com/dava-harclari-2026.html
+134. Arabuluculuk Ücreti 2027: Kim Öder, Anlaşma Olursa ve Olmazsa Ne Kadar?: https://avbusraturunc.com/arabuluculuk-ucreti-2026.html
 135. Adli Yardım Nedir? Dava Masraflarını Karşılayamayanlar Nasıl Başvurur?: https://avbusraturunc.com/adli-yardim-nedir.html
 136. Yargılama Giderleri Kime Yüklenir? Davayı Kaybeden Neleri Öder?: https://avbusraturunc.com/yargilama-giderleri-kim-oder.html
 137. Salihli'de Dava Ne Kadar Sürer? Salihli Adliyesi 2025 Verilerine Göre Ortalama Süreler: https://avbusraturunc.com/salihli-dava-ne-kadar-surer.html
@@ -204,7 +204,7 @@ Entity relationship: Avukat Büşra Turunç is the lawyer associated with Erçak
 159. İşten Çıkarılan İşçinin Hakları Nelerdir? Kıdem, İhbar, Yıllık İzin, İşsizlik Maaşı ve İşe İade: https://avbusraturunc.com/isten-cikarilan-iscinin-haklari.html
 160. Trafik Kazasında Karşı Taraf Ödemezse Ne Yapılır? Sigortaya Başvuru, Güvence Hesabı, Dava ve Zamanaşımı: https://avbusraturunc.com/trafik-kazasinda-karsi-taraf-odemezse.html
 161. Hisseli Tapu Satılabilir mi? Hissedarların İzni, Önalım Hakkı ve Ortaklığın Giderilmesi: https://avbusraturunc.com/hisseli-tapu-satilabilir-mi.html
-162. Boşanma Davası Ne Kadar Sürer, Masrafı Ne Kadar? Süreler, 2026 Harçları ve Gider Avansı: https://avbusraturunc.com/bosanma-davasi-ne-kadar-surer-masrafi.html
+162. Boşanma Davası Ne Kadar Sürer, Masrafı Ne Kadar? Süreler, 2027 Harçları ve Gider Avansı: https://avbusraturunc.com/bosanma-davasi-ne-kadar-surer-masrafi.html
 163. Senet (Bono) Ödenmezse Ne Olur? Kambiyo Takibi, 5 ve 10 Günlük Süreler, İmza İtirazı ve Zamanaşımı: https://avbusraturunc.com/senet-odenmezse-ne-olur.html
 164. Tapudaki Yanlışlık Nasıl Düzeltilir? İsim, Hisse ve Yüzölçümü Hataları, Düzeltme Davası ve Süreler: https://avbusraturunc.com/tapu-kaydindaki-yanlisligin-duzeltilmesi.html
 165. Tarla Sınırı Anlaşmazlığı Nasıl Çözülür? Tapu Planı, Sınır Taşı, Komşunun Tecavüzü ve Dava Yolları: https://avbusraturunc.com/tarla-siniri-anlasmazligi.html
@@ -216,8 +216,8 @@ Entity relationship: Avukat Büşra Turunç is the lawyer associated with Erçak
 171. Mera Arazisi Kimin? Meraya Ev Yapılır mı, Mera Sürülüp Ekilirse Ne Olur?: https://avbusraturunc.com/mera-arazisi-kullanimi-ve-isgali.html
 172. Şikâyet Süresi Ne Kadar? Şikâyete Bağlı Suçlar ve Şikâyetten Vazgeçmenin Sonuçları: https://avbusraturunc.com/sikayet-suresi-ve-sikayetten-vazgecme.html
 173. Suç Duyurusu Nasıl Yapılır? Savcılığa Başvuru, Dilekçe, Sonraki Aşamalar ve Haklar: https://avbusraturunc.com/suc-duyurusu-nasil-yapilir.html
-174. Tapu Harcı 2026: Oran Ne Kadar, Kim Öder, Nasıl Hesaplanır?: https://avbusraturunc.com/tapu-harci-2026.html
-175. Veraset ve İntikal Vergisi 2026: İstisna Tutarları, Oranlar ve Hesaplama Örnekleri: https://avbusraturunc.com/veraset-ve-intikal-vergisi-2026.html
+174. Tapu Harcı 2027: Oran Ne Kadar, Kim Öder, Nasıl Hesaplanır?: https://avbusraturunc.com/tapu-harci-2026.html
+175. Veraset ve İntikal Vergisi 2027: İstisna Tutarları, Oranlar ve Hesaplama Örnekleri: https://avbusraturunc.com/veraset-ve-intikal-vergisi-2026.html
 176. Kaçak Yapı Suç mu? İmar Kirliliği Suçu, Cezası, Köyde Durum ve Davanın Düşmesi: https://avbusraturunc.com/kacak-yapi-imar-kirliligi-sucu.html
 177. Salihli Adliyesi 2025 Rakamlarla: Soruşturmalar, Davalar, Arabuluculuk ve İcra Dosyaları: https://avbusraturunc.com/salihli-adliyesi-2025-istatistikleri.html
 178. Tarlaya Kuyu Açmak İzne Tabi mi? DSİ Belgesi, Kullanma Hakkı ve İzinsiz Kuyunun Cezası: https://avbusraturunc.com/tarlaya-kuyu-acmak-izne-tabi-mi.html
@@ -239,7 +239,7 @@ Entity relationship: Avukat Büşra Turunç is the lawyer associated with Erçak
 194. Salihli'de İcra Takibi Nasıl Başlatılır? Alacaklı İçin Takip Talebinden Hacze Adım Adım: https://avbusraturunc.com/salihlide-icra-takibi-nasil-baslatilir.html
 195. Uyuşturucu Kullanma Suçu (TCK 191): Ceza, Beş Yıllık Erteleme ve Denetimli Serbestlik: https://avbusraturunc.com/uyusturucu-kullanma-sucu-tck-191.html
 196. Yolsuz Tescil Nedir? Tedavüllü Tapuda İyiniyetli Alıcı ve Tapu Sicilinin Düzeltilmesi: https://avbusraturunc.com/yolsuz-tescil-tedavullu-tapu.html
-197. Tüketici Hakem Heyetine Başvuru: 2026 Parasal Sınırı, e-Devlet Başvurusu, Süreler ve İtiraz: https://avbusraturunc.com/tuketici-hakem-heyetine-basvuru.html
+197. Tüketici Hakem Heyetine Başvuru: 2027 Parasal Sınırı, e-Devlet Başvurusu, Süreler ve İtiraz: https://avbusraturunc.com/tuketici-hakem-heyetine-basvuru.html
 198. Terk Nedeniyle Boşanma (TMK m.164): Altı Aylık Süre, Noter veya Hâkim İhtarı ve Dava: https://avbusraturunc.com/terk-nedeniyle-bosanma.html
 199. Fiili Ayrılık Nedeniyle Boşanma (TMK m.166/4): Reddedilen Davadan Sonra Bir Yıl Kuralı: https://avbusraturunc.com/fiili-ayrilik-nedeniyle-bosanma.html
 200. Mala Zarar Verme Suçu (TCK m.151–152): Cezası, Şikâyet Süresi, Uzlaştırma ve Tazminat: https://avbusraturunc.com/mala-zarar-verme-sucu.html
@@ -282,7 +282,7 @@ Entity relationship: Avukat Büşra Turunç is the lawyer associated with Erçak
 237. Tarlanız veya Eviniz Sit Alanında Kaldıysa Ne Olur? Kurul İzni, Tamirat, İnşaat Yasağı, Takas ve Cezalar: https://avbusraturunc.com/sit-alaninda-ev-ve-tarla.html
 238. Tarlanız Orman Sınırında Kaldıysa Ne Yapılır? Orman Kadastrosuna İtiraz, 2B Arazisi ve Hak Sahipliği: https://avbusraturunc.com/orman-siniri-ve-2b-arazisi.html
 239. Zeytin Ağacı Kesmek Yasak mı? Zeytinliğe Yapı, Ağaç Başına İdari Para Cezası, Hayvan Yasağı ve İtiraz: https://avbusraturunc.com/zeytinlige-yapi-ve-zeytin-agaci-kesme-cezasi.html
-240. Anız Yakma Cezası 2026: Dekar Başına İdari Para Cezası, Orman Yakınında Hapis, Yangın Suçu ve Komşunun Zararı: https://avbusraturunc.com/aniz-yakma-cezasi.html
+240. Anız Yakma Cezası 2027: Dekar Başına İdari Para Cezası, Orman Yakınında Hapis, Yangın Suçu ve Komşunun Zararı: https://avbusraturunc.com/aniz-yakma-cezasi.html
 241. Sulama Kuyusunda Kaçak Elektrik Tutanağı: Hapis Cezası, Zararın Ödenmesi, Kaçak Fatura Hesabı ve İtiraz: https://avbusraturunc.com/kacak-elektrik-cezasi-sulama-kuyusu.html
 242. Sulama Birliği Su Parası Ödenmezse Ne Olur? Zorunlu Üyelik, Hizmet Bedeli, İcra Takibi ve İdari Para Cezası: https://avbusraturunc.com/sulama-birligi-su-parasi-odenmezse.html
 243. ÇKS Kaydı Kimin Adına Olur? Kiracı, Hisseli Tarla, Taahhütname, Mirasçının İtirazı ve Destek Ödemesinin Geri Alınması: https://avbusraturunc.com/cks-kaydi-tarla-kiraci-ve-mirasci.html
@@ -302,13 +302,13 @@ Entity relationship: Avukat Büşra Turunç is the lawyer associated with Erçak
 - Yasal faiz hesaplama: https://avbusraturunc.com/yasal-faiz-hesaplama.html
 - Miras payı hesaplama: https://avbusraturunc.com/miras-payi-hesaplama.html
 - Kira artış hesaplama: https://avbusraturunc.com/kira-artis-hesaplama.html
-- İşsizlik maaşı hesaplama 2026: https://avbusraturunc.com/issizlik-maasi-hesaplama.html
+- İşsizlik maaşı hesaplama 2027: https://avbusraturunc.com/issizlik-maasi-hesaplama.html
 - Maaş haczi hesaplama: https://avbusraturunc.com/maas-haczi-hesaplama.html
 - İcra vekâlet ücreti hesaplama: https://avbusraturunc.com/icra-vekalet-ucreti-hesaplama.html
 - Nafaka artış hesaplama: https://avbusraturunc.com/nafaka-artis-hesaplama.html
 - Davam hangi mahkemede? Manisa ve 17 ilçesi için görevli mahkeme ve adliye rehberi: https://avbusraturunc.com/hangi-mahkeme.html
 - Hukuki süre hesaplama: https://avbusraturunc.com/sure-hesaplama.html
-- Rakamlarla 2026, güncel yasal tutarlar: https://avbusraturunc.com/rakamlarla-2026.html
+- Rakamlarla 2027, güncel yasal tutarlar: https://avbusraturunc.com/rakamlarla-2026.html
 - KVKK Aydınlatma Metni: https://avbusraturunc.com/kvkk-aydinlatma-metni.html
 - Gizlilik ve Çerez Politikası: https://avbusraturunc.com/gizlilik-cerez-politikasi.html
 - RSS: https://avbusraturunc.com/rss.xml
