@@ -2,8 +2,9 @@
 'use strict';
 /* 4447 sayılı Kanun m.50: günlük ödenek = son 4 ay prime esas kazanç ortalamasının %40'ı;
    aylık ödenek brüt asgari ücretin %80'ini geçemez; yalnızca damga vergisi kesilir.
-   2026 brüt asgari ücret ve damga oranı: İŞKUR 2026 işsizlik ödeneği hesap tablosu. */
-var BRUT_ASGARI = 33030.00, DAMGA = 0.00759, YIL = 2026;
+   2027 brüt asgari ücret: Asgari Ücret Tespit Komisyonu Kararı 2026/1 (RG 25.12.2026, 33471), günlük 1.432,20 TL x 30.
+   Damga oranı: 488 sayılı Kanun (1) sayılı tablo IV-1-b, binde 7,59. */
+var BRUT_ASGARI = 42966.00, DAMGA = 0.00759, YIL = 2027;
 var el = function(id){return document.getElementById(id)};
 function money(x){return new Intl.NumberFormat('tr-TR',{style:'currency',currency:'TRY',minimumFractionDigits:2,maximumFractionDigits:2}).format(x)}
 function num(id){var s=String(el(id).value).trim().replace(',','.');if(s==='')return NaN;var v=parseFloat(s);return isFinite(v)?v:NaN}

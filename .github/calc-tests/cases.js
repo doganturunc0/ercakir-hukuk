@@ -54,7 +54,7 @@ module.exports=[
 ['miras-payi-hesaplama',{es:'evet',cocuk:'1',olenCocuk:'-2'},'#mirasBtn','mirasResult','bad'],
 ['miras-payi-hesaplama',{es:'evet',cocuk:'1.5'},'#mirasBtn','mirasResult','bad'],
 // İşsizlik maaşı: beklenen net tutarlar İŞKUR 2026 hesap tablosuyla aynıdır (13.111,72 / 21.833,02 / 26.223,44)
-['issizlik-maasi-hesaplama',{ay1:'33030',ay2:'33030',ay3:'33030',ay4:'33030',primGun:'700',son120:'evet',neden:'evet'},'#issizBtn','issizResult','ok'],
+['issizlik-maasi-hesaplama',{ay1:'42966',ay2:'42966',ay3:'42966',ay4:'42966',primGun:'700',son120:'evet',neden:'evet'},'#issizBtn','issizResult','ok'],
 ['issizlik-maasi-hesaplama',{ay1:'55000',ay2:'55000',ay3:'55000',ay4:'55000',primGun:'950',son120:'evet',neden:'evet'},'#issizBtn','issizResult','ok'],
 ['issizlik-maasi-hesaplama',{ay1:'80000',ay2:'80000',ay3:'80000',ay4:'80000',primGun:'1100',son120:'evet',neden:'evet'},'#issizBtn','issizResult','bad'],
 ['issizlik-maasi-hesaplama',{ay1:'40000',ay2:'42000',ay3:'44000',ay4:'46000',primGun:'1080',son120:'evet',neden:'evet'},'#issizBtn','issizResult','ok'],

@@ -50,7 +50,7 @@ const T = [
    ref: v => { const x = +v.miktar; let u; if (x <= 78125) u = Math.min(12500, r2(x)); else { const D = [[8e5, 16], [8e5, 15], [16e5, 14], [16e5, 13], [24e5, 11], [32e5, 8], [4e6, 5], [48e5, 3], [56e5, 2], [Infinity, 1]]; let k = x; u = 0; for (const [w, o] of D) { if (k <= 0) break; const p = Math.min(k, w); u += r2(p * o / 100); k -= p } u = r2(u) } return [u, r2(u * .75)] } },
  { name: 'İşsizlik maaşı', page: 'issizlik-maasi-hesaplama', btn: '#issizBtn', out: 'issizResult',
    gen: () => { const a = ri(20000, 150000); const f = () => String(rnd() < .5 ? a : ri(20000, 150000)); return { ay1: f(), ay2: f(), ay3: f(), ay4: f(), primGun: String(ri(500, 1095)), son120: 'evet', neden: 'evet' } },
-   ref: v => { const g = +v.primGun; if (g > 1080) return 'err'; const sure = g >= 1080 ? 300 : g >= 900 ? 240 : g >= 600 ? 180 : 0; if (!sure) return 'prim'; const o = (+v.ay1 + +v.ay2 + +v.ay3 + +v.ay4) / 4; const b = Math.min(r2(o * .4), r2(33030 * .8)); const d = r2(b * .00759), n = r2(b - d); return [n, b, d, r2(n * sure / 30), r2(o)] },
+   ref: v => { const g = +v.primGun; if (g > 1080) return 'err'; const sure = g >= 1080 ? 300 : g >= 900 ? 240 : g >= 600 ? 180 : 0; if (!sure) return 'prim'; const o = (+v.ay1 + +v.ay2 + +v.ay3 + +v.ay4) / 4; const b = Math.min(r2(o * .4), r2(42966 * .8)); const d = r2(b * .00759), n = r2(b - d); return [n, b, d, r2(n * sure / 30), r2(o)] },
    extra: (v, t) => { const g = +v.primGun; const sure = g >= 1080 ? 300 : g >= 900 ? 240 : g >= 600 ? 180 : 0; return !sure || t.includes(sure + ' gün') } },
  // Ana sayfa (script.js)
  { name: 'Kıdem (ana sayfa)', page: 'index', pre: '.calc-tabs button[data-tab="kidem"]', btn: '#kidem .calc-btn', out: 'kidemResult',

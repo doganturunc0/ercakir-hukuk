@@ -116,7 +116,7 @@
    "cap": "53919"
   },
   "kind": "bad",
-  "text": "İşe giriş ve çıkış tarihleri 1950 ile 2027 yılları arasında olmalıdır.",
+  "text": "İşe giriş ve çıkış tarihleri 1950 ile 2028 yılları arasında olmalıdır.",
   "live": "polite"
  },
  {
@@ -140,7 +140,7 @@
    "end": "9999-12-31"
   },
   "kind": "bad",
-  "text": "Başlangıç ve bitiş tarihleri 1950 ile 2027 yılları arasında olmalıdır.",
+  "text": "Başlangıç ve bitiş tarihleri 1950 ile 2028 yılları arasında olmalıdır.",
   "live": "polite"
  },
  {
@@ -575,16 +575,16 @@
  {
   "page": "issizlik-maasi-hesaplama",
   "fields": {
-   "ay1": "33030",
-   "ay2": "33030",
-   "ay3": "33030",
-   "ay4": "33030",
+   "ay1": "42966",
+   "ay2": "42966",
+   "ay3": "42966",
+   "ay4": "42966",
    "primGun": "700",
    "son120": "evet",
    "neden": "evet"
   },
   "kind": "ok",
-  "text": "AYLIK NET İŞSİZLİK MAAŞI ₺13.111,72 AYLIK BRÜT ÖDENEK ₺13.212,00 DAMGA VERGİSİ (BİNDE 7,59) ₺100,28 ÖDENEK SÜRESİ 180 gün (6 ay) TOPLAM NET ÖDEME ₺78.670,32 SON 4 AY BRÜT ORTALAMA ₺33.030,00 2026 yılı brüt asgari ücreti (₺33.030,00) esas alınmıştır. Kesin tutarı ve hak sahipliğini İŞKUR belirler.",
+  "text": "AYLIK NET İŞSİZLİK MAAŞI ₺17.055,96 AYLIK BRÜT ÖDENEK ₺17.186,40 DAMGA VERGİSİ (BİNDE 7,59) ₺130,44 ÖDENEK SÜRESİ 180 gün (6 ay) TOPLAM NET ÖDEME ₺102.335,76 SON 4 AY BRÜT ORTALAMA ₺42.966,00 2027 yılı brüt asgari ücreti (₺42.966,00) esas alınmıştır. Kesin tutarı ve hak sahipliğini İŞKUR belirler.",
   "live": "polite"
  },
  {
@@ -599,7 +599,7 @@
    "neden": "evet"
   },
   "kind": "ok",
-  "text": "AYLIK NET İŞSİZLİK MAAŞI ₺21.833,02 AYLIK BRÜT ÖDENEK ₺22.000,00 DAMGA VERGİSİ (BİNDE 7,59) ₺166,98 ÖDENEK SÜRESİ 240 gün (8 ay) TOPLAM NET ÖDEME ₺174.664,16 SON 4 AY BRÜT ORTALAMA ₺55.000,00 2026 yılı brüt asgari ücreti (₺33.030,00) esas alınmıştır. Kesin tutarı ve hak sahipliğini İŞKUR belirler.",
+  "text": "AYLIK NET İŞSİZLİK MAAŞI ₺21.833,02 AYLIK BRÜT ÖDENEK ₺22.000,00 DAMGA VERGİSİ (BİNDE 7,59) ₺166,98 ÖDENEK SÜRESİ 240 gün (8 ay) TOPLAM NET ÖDEME ₺174.664,16 SON 4 AY BRÜT ORTALAMA ₺55.000,00 2027 yılı brüt asgari ücreti (₺42.966,00) esas alınmıştır. Kesin tutarı ve hak sahipliğini İŞKUR belirler.",
   "live": "polite"
  },
  {
@@ -629,7 +629,7 @@
    "neden": "evet"
   },
   "kind": "ok",
-  "text": "AYLIK NET İŞSİZLİK MAAŞI ₺17.069,45 AYLIK BRÜT ÖDENEK ₺17.200,00 DAMGA VERGİSİ (BİNDE 7,59) ₺130,55 ÖDENEK SÜRESİ 300 gün (10 ay) TOPLAM NET ÖDEME ₺170.694,50 SON 4 AY BRÜT ORTALAMA ₺43.000,00 2026 yılı brüt asgari ücreti (₺33.030,00) esas alınmıştır. Kesin tutarı ve hak sahipliğini İŞKUR belirler.",
+  "text": "AYLIK NET İŞSİZLİK MAAŞI ₺17.069,45 AYLIK BRÜT ÖDENEK ₺17.200,00 DAMGA VERGİSİ (BİNDE 7,59) ₺130,55 ÖDENEK SÜRESİ 300 gün (10 ay) TOPLAM NET ÖDEME ₺170.694,50 SON 4 AY BRÜT ORTALAMA ₺43.000,00 2027 yılı brüt asgari ücreti (₺42.966,00) esas alınmıştır. Kesin tutarı ve hak sahipliğini İŞKUR belirler.",
   "live": "polite"
  },
  {
